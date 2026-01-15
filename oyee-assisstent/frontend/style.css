@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle, #0a2a3f, #000);
+  font-family: Arial;
+  color: #00f6ff;
+}
+
+.app {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+#title {
+  text-shadow: 0 0 20px #00f6ff;
+}
+
+#chat {
+  height: 350px;
+  overflow-y: auto;
+  border: 1px solid #00f6ff;
+  border-radius: 10px;
+  padding: 10px;
+  background: rgba(0,0,0,0.6);
+}
+
+button {
+  padding: 14px;
+  border-radius: 50%;
+  border: none;
+  margin: 5px;
+  background: #00f6ff;
+  font-size: 18px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+  background: #111;
+  margin: 30% auto;
+  padding: 20px;
+  width: 80%;
+  border-radius: 10px;
+}
